@@ -1,1 +1,5 @@
-{"version":"1.2.1","url":"https://oseven.gumroad.com/l/o-seven","notes":"O-Seven v1.2.1: fixes a first-run bug where the folder setup window could block the License Agreement dialog. Also includes all v1.2.0 features: Glossary, Prompt Lexicon, video playback in Gallery, and more."}
+{
+  "version": "1.2.2",
+  "url": "https://oseven.gumroad.com/l/o-seven",
+  "notes": "Added full Simplified Chinese (简体中文) UI, license agreement, onboarding, and Copy-for-AI guide (alongside English and Traditional Chinese; your own notes are never translated)."
+}
