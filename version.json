@@ -1,5 +1,6 @@
 {
-  "version": "1.4.0",
+  "version": "1.5.0",
   "url": "https://oseven.gumroad.com/l/o-seven",
-  "notes": "Important: Please completely close O-Seven before updating, and keep the old folder until you have checked Settings > Notes folder. New in v1.4.0: Workspace Timeline, rename notes with links updated, orbs or list on the first level, and new Linen Taupe, Pure black and Pure white themes."
+  "sha256": "b1cf01b1db64238e4136de4447a4e6669b2284888a3529795ec5137af3b01e23",
+  "notes": "Important: Please completely close O-Seven before updating, and keep the old folder until you have checked Settings > Notes folder. New in v1.5.0: an Update button in Settings for future versions, Back returns to your place in Timeline and Travel map, and deep caramel orbs in Linen Taupe."
 }
